@@ -237,7 +237,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## 📞 Support
 
-##email : sazzadhossain74274@gmail.com
+## email : sazzadhossain74274@gmail.com
 
 ---
 
