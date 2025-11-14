@@ -1,0 +1,14 @@
+Age
+Gender
+Item Purchased
+Category
+Purchase Amount (USD)
+Location
+Size
+Color
+Season
+Review Rating
+Discount Applied
+Previous Purchases
+Payment Method
+Frequency of Purchases
